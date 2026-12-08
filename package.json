@@ -1,0 +1,11 @@
+{
+  "name": "local.enter-approve",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "PI-Desktop plugin: approve permission requests with Enter, reject with Esc.",
+  "author": "MeltLilytyh",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/MeltLilytyh/pi-enter-approve.git" },
+  "keywords": ["pi-desktop", "plugin", "keyboard", "permission"]
+}

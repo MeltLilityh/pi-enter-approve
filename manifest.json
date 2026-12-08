@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "local.enter-approve",
+  "name": "Enter Approve",
+  "version": "0.1.0",
+  "description": "Approve pending permission requests with Enter and reject with Esc, no mouse needed.",
+  "i18n": {
+    "zh-CN": {
+      "name": "回车批准",
+      "description": "权限请求弹出时按回车批准（允许一次）、Esc 拒绝，无需鼠标。"
+    }
+  },
+  "author": "local",
+  "enabledByDefault": true,
+  "main": "main.js",
+  "renderer": "renderer.js",
+  "permissions": ["renderer.extension"],
+  "engines": { "piDesktop": ">=0.24.0" },
+  "activationEvents": ["onStartup"]
+}
